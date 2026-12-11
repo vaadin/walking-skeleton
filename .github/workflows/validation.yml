@@ -30,7 +30,7 @@ jobs:
           cd assembly/target
           for ASSEMBLY in empty flow ; do
             echo "> ==================== Building walking-skeleton-${ASSEMBLY} ..."
-            unzip -q walking-skeleton-${ASSEMBLY}
+            jar xf walking-skeleton-${ASSEMBLY}.zip
             cd walking-skeleton
             mvn -ntp -B -q clean package
             cd ..
