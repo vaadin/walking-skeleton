@@ -15,6 +15,7 @@ on:
       - v25.2
       - v25.3
       - v25.4
+      - v25.5
 
 jobs:
   build_assembly:
